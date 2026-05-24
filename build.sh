@@ -1,7 +1,6 @@
 #!/bin/bash
 
 #login into DockerHub:
-docker login
 
 #stopping existing container:
 docker stop react
